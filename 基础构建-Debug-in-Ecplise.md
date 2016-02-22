@@ -1,5 +1,5 @@
 + 准备完整的工程
-<img src="images/debug_init.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png" width="100%"/>
 `工程以Maven为构建骨架`
 + 启动工程(exec:java)
 	+ <a href="code/debug-init.zip">示例下载</a>, 可用于对照以下流程
