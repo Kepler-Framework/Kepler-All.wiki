@@ -19,18 +19,18 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_create.png" width="100%"/>
 + 目录结构  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_project.png" width="100%"/>
-	+ modules
+	+ modules  
 	`Maven聚合构建`
-	+ parent
+	+ parent  
 	`项目共同配置，如需要引入的依赖包`
-	+ interface
+	+ interface  
 	`服务接口`
-	+ service
+	+ service  
 	`服务实现`
-	+ client
+	+ client  
 	`服务客户端，可用于测试`
 + 导入项目(Eclipse Import)  
-`点击Eclipse.File -> Import`，选择`Maven -> Existing Maven Projects`  
+`点击Eclipse.File -> Import`，选择`Maven -> Existing Maven Projects`    
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_modules.png" width="100%"/>  
 + 初始项目  
 `由于构建时已划分模块，需将各模块安装至Maven仓库以供后续开发中能互相引用`  
