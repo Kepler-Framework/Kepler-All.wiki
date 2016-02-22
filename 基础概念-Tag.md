@@ -3,5 +3,5 @@
 	+ 请求不指定Tag时将定位到No Tag(Main)服务集群
 	+ 请求若指定Tag=A时将定位到Tag A服务集群
 	+ 请求若指定Tag=B时将定位到Tag B服务集群
-	+ 请求若指定Tag=C时，`由于Tag所属集群不存在`依然会使用No Tag(Main)集群
+	+ 请求若指定Tag=C时，`由于Tag所属集群不存在`依然使用No Tag(Main)集群
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width="80%"/> 
