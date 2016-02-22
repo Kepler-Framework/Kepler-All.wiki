@@ -1,11 +1,11 @@
 + 如何安装
-	+ Clone项目
+	+ Clone项目  
 	`git clone https://github.com/Kepler-Framework/Kepler-Maven`
-	+ 进入Kepler-Maven目录
+	+ 进入Kepler-Maven目录  
 	`cd Kepler-Maven`
-	+ 安装至Maven本地仓库
+	+ 安装至Maven本地仓库  
 	`mvn clean install`
-	+ (可选)安装至Maven内网私服
+	+ (可选)安装至Maven内网私服  
 	`mvn clean deploy`
 + 构建项目  
 mvn archetype:generate -DarchetypeGroupId=com.kepler -DarchetypeArtifactId=kepler-maven -DarchetypeVersion=0.0.6-SNAPSHOT
