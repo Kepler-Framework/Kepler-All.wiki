@@ -18,5 +18,6 @@
 			+ 观察@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]直到一定时间内没有任何请求进入该服务
 			+ Kill -9
 	+ 灰度发布
+	`考虑以下场景，Client调用TestApp1接口，TestApp1接口的实现依赖于TestApp2接口，TestApp2接口的实现依赖于TestApp3接口`
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_gray.png" width="100%"/> 
 	+ 环境隔离
