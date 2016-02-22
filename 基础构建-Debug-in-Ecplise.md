@@ -1,5 +1,5 @@
-+ 准备完整的工程  
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png" width="85%"/>  
++ 准备完整的工程   
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png" width="70%"/>    
 `工程以Maven为构建骨架`
 + 启动工程(exec:java)
 	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/debug-init">示例下载</a>, 可用于对照以下流程
@@ -15,3 +15,4 @@
 			...
 		```
 		`则启动时无需再指定-Dcom.kepler.main.impl.start.xml`
+	+ 频繁调试场景需要结合mvn clean package使用
