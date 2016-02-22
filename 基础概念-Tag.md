@@ -7,6 +7,10 @@
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width="80%"/> 
 + 场景举例
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E5%AE%89%E5%85%A8%E5%85%B3%E9%97%AD">安全关闭</a>]  
-	虽然框架支持安全关闭，但某些情况下(如服务代码存在Bug)导致某些资源无法完全释放
+	虽然框架支持安全关闭，但某些情况下(如应用代码存在Bug)资源释放失败会导致难以预计的后果：
+		+ 1，数据库连接顺利释放 
+		+ 2，其他资源释放失败(比如存在Bug)
+		+ 3，由于步骤2导致安全关闭无法顺利完成
+		+ 4，后续更多请求进入服务但此时已经无法处理并抛出异常  
 	+ 灰度发布
 	+ 环境隔离
