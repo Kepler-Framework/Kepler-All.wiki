@@ -22,7 +22,7 @@
 	`服务发布/订阅版本`
 	+ Catalog
 	`服务所属目录`
-	######以通知服务案例描述Version和Catalog属性：
+	+ 以通知服务案例描述Version和Catalog属性：
 		+ `原始需求，使用普通邮件通知表示为catalog=mail&version=0.0.1`
 		+ `迭代需求，使用标题邮件通知表示为catalog=mail&version=0.0.2`
 		+ `新增需求，使用推送消息通知表示为catalog=push&version=0.0.1`
