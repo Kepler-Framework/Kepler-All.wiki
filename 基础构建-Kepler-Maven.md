@@ -8,7 +8,8 @@
 	+ (可选)安装至Maven内网私服  
 	`mvn clean deploy`
 + 构建项目  
-mvn archetype:generate -DarchetypeGroupId=com.kepler -DarchetypeArtifactId=kepler-maven -DarchetypeVersion=0.0.6-SNAPSHOT
+mvn archetype:generate -DarchetypeGroupId=com.kepler -DarchetypeArtifactId=kepler-maven \  
+-DarchetypeVersion=0.0.6-SNAPSHOT
 	+ -DarchetypeGroupId=com.kepler -DarchetypeArtifactId=kepler-maven为Kepler_Maven坐标
 	+ -DarchetypeVersion=`0.0.6-SNAPSHO`按实际Kepler_Maven版本将所有不同 
 + 构建参数  
