@@ -15,4 +15,4 @@
 			...
 		```
 		`则启动时无需再指定-Dcom.kepler.main.impl.start.xml`
-	+ 频繁调试场景需要结合mvn clean package使用
+	+ 频繁调试场景需要结合`mvn clean package exec:java`组合使用
