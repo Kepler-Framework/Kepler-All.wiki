@@ -12,9 +12,9 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 -DarchetypeArtifactId=kepler-maven \  
 -DarchetypeVersion=0.0.6-SNAPSHOT
 	+ -DarchetypeGroupId=com.kepler -DarchetypeArtifactId=kepler-maven  
-	Kepler_Maven坐标
+	`Kepler_Maven坐标`
 	+ -DarchetypeVersion=`0.0.6-SNAPSHO`  
-	实际Kepler_Maven版本将所有不同 
+	`实际Kepler_Maven版本将所有不同` 
 + 构建参数  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_create.png" width="100%"/>
 + 目录结构  
