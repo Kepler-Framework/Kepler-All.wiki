@@ -1,4 +1,4 @@
-+ 准备完整的工程
++ 准备完整的工程  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png" width="85%"/>  
 `工程以Maven为构建骨架`
 + 启动工程(exec:java)
