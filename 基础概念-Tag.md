@@ -25,4 +25,11 @@
 		+ 3，TestApp2接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server3">TestApp3</a>]接口   
 	`假设TestApp3部署3台服务，如何进行灰度升级？`
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_gray.png" width="100%"/> 
-	+ 环境隔离
+		+ 方案:  
+			+ 1，更新Host1中TestApp3服务，并标记为Tag=gray
+			+ 2，灰度Client流量，并将请求标记为Tag=gray。@See[<a href="">TagFilter</a>]
+			+ 3，观察Client流量  
+			+ 4，灰度Host2/3，重复步骤(2，3)
+			+ 5，灰度成功后，当前状态为Client所有流量均标记为Tag=gray，TestApp3所有服务均标记为Tag=gray  
+			+ 6，切换TestApp3所有服务关闭标记(No Tag)
+			+ 7，关闭Client灰度     
