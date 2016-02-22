@@ -21,7 +21,7 @@
 	`考虑以下场景`  
 		+ 1，Client调用TestApp1接口
 		+ 2，TestApp1接口的实现依赖于TestApp2接口
-		+ 3，TestApp2接口的实现依赖于TestApp3接口 
+		+ 3，TestApp2接口的实现依赖于TestApp3接口   
 	`假设TestApp3部署3台服务，如何进行灰度升级？`
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_gray.png" width="100%"/> 
 	+ 环境隔离
