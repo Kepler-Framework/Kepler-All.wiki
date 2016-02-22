@@ -13,5 +13,9 @@
 		+ 3，由于步骤2导致安全关闭无法顺利完成
 		+ 4，后续更多请求进入服务但此时已经无法处理并抛出异常  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_shutdown.png" width="100%"/> 
+		+ 方案:
+			+ 增加(切换)Tag，使原本应该命中至该服务的请求改而请求其他服务
+			+ 观察@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]直到一定时间内没有任何请求进入该服务
+			+ Kill -9
 	+ 灰度发布
 	+ 环境隔离
