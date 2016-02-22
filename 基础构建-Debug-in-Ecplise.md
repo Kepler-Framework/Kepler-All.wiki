@@ -1,0 +1,18 @@
++ 准备完整的工程
+<img src="images/debug_init.png" width="100%"/>
+`工程以Maven为构建骨架`
++ 启动工程(exec:java)
+	+ <a href="code/debug-init.zip">示例下载</a>, 可用于对照以下流程
+	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_exec_java.png" width="100%"/>
+	+ -Dexec.mainClass=com.kepler.main.impl.Start
+	`内置服务器(Netty)的启动入口`
+	+ -Dcom.kepler.main.impl.start.xml=kepler-service.xml
+	`服务启动配置`	
+		+ (可选的)在<a href="code/debug-init/src/main/java/kepler.conf">kepler.conf</a>中指定服务启动配置
+		```
+			...
+			com.kepler.main.impl.start.xml=kepler-service.xml
+			...
+		```
+		`则启动时无需再指定-Dcom.kepler.main.impl.start.xml`
+
