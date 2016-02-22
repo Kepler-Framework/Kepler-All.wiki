@@ -28,6 +28,6 @@
 		+ `新增需求，使用推送消息通知表示为catalog=push&version=0.0.1`
 + Service在发布与订阅中的作用
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/service.png" width="100%"/>
-######在发布/订阅过程中，Service表示为某个接口在Version+Catalog维度上的唯一标识
-	+ `服务发布者通过Service告知注册中心自身发布(Export)的服务维度`
-	+ `服务调用者通过Service告知注册中心自身依赖(Import)的服务维度`
+	+ 发布/订阅过程中，Service表示为某个接口在Version+Catalog维度上的唯一标识
+		+ `服务发布者通过Service告知注册中心自身发布(Export)的服务维度`
+		+ `服务调用者通过Service告知注册中心自身依赖(Import)的服务维度`
