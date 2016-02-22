@@ -1,1 +1,12 @@
-124124214
++ SID是什么  
+	+ SID指当前服务进程在整个分布式环境中的唯一ID
+	+ SID变动将会影响到@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]的统计结果
++ SID做什么  
+`考虑以下场景`
+	+ Server A在T1时间正常运行，并且向Kepler Collect回收数据
+	+ Server A在T2时间事故停机，停止向Kepler Collect回收数据
+	+ Server A在T3时间恢复运行，恢复向Kepler Collect回收数据  
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/sid.png" width="80%"/>  
+`由于SID分布式环境中唯一的特性，保证以上场景发生后Server A回收数据的完整性和延续性`
++ SID的生成
+	+ 如果使用@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%9E%84%E5%BB%BA-%E6%89%93%E5%8C%85%E4%B8%8E%E9%83%A8%E7%BD%B2">Kepler-Maven<a>]创建工程，则run.sh脚本中将自动生成SID
