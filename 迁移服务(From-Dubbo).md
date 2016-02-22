@@ -16,9 +16,9 @@
 		`Kepler服务端配置`
 		+ <a href="code/migrate/src/main/java/kepler-client.xml">kepler-client.xml</a>
 		`Kepler客户端配置`
-		+ ######<a href="code/migrate/src/main/java/kepler.conf">kepler.conf</a>
+		+ <a href="code/migrate/src/main/java/kepler.conf">kepler.conf</a>
 		`框架配置文件`
-		+ ######<a href="code/migrate/src/main/java/log4j.properties">log4j.properties</a>
+		+ <a href="code/migrate/src/main/java/log4j.properties">log4j.properties</a>
 		`可选`
 	+ <a href="code/migrate/pom.xml">pom.xml</a>
 + 推荐开启`-XX:+PrintGCDetails`
