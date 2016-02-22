@@ -12,5 +12,6 @@
 	+ 如果使用@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%9E%84%E5%BB%BA-%E6%89%93%E5%8C%85%E4%B8%8E%E9%83%A8%E7%BD%B2">Kepler-Maven<a>]创建工程，则run.sh将自动生成SID并保存在当前目录  
 	+ 如果自行构建则需在启动时指定SID
 		+ 如java -jar -Dcom.kepler.host.impl.serverhost.sid=[指定SID值] [Kepler工程启动包]
-		+ 或在kepler.conf中添加:
+		+ 或kepler.conf中添加:
 			com.kepler.host.impl.serverhost.sid=[指定SID值]  
+	+ 如果均不指定则默认使用UUID替代
