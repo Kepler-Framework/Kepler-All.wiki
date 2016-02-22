@@ -1,0 +1,33 @@
++ 如何安装
+	+ Clone项目
+	`git clone https://github.com/Kepler-Framework/Kepler-Maven`
+	+ 进入Kepler-Maven目录
+	`cd Kepler-Maven`
+	+ 安装至Maven本地仓库
+	`mvn clean install`
+	+ (可选)安装至Maven内网私服
+	`mvn clean deploy`
++ 构建项目  
+mvn archetype:generate -DarchetypeGroupId=com.kepler -DarchetypeArtifactId=kepler-maven -DarchetypeVersion=0.0.6-SNAPSHOT
+	+ -DarchetypeGroupId=com.kepler -DarchetypeArtifactId=kepler-maven为Kepler_Maven坐标
+	+ -DarchetypeVersion=`0.0.6-SNAPSHO`按实际Kepler_Maven版本将所有不同 
++ 构建参数  
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png/maven_create.png" width="100%"/>
++ 目录结构  
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png/maven_project.png" width="100%"/>
+	+ modules
+	`Maven聚合构建`
+	+ parent
+	`项目共同配置，如需要引入的依赖包`
+	+ interface
+	`服务接口`
+	+ service
+	`服务实现`
+	+ client
+	`服务客户端，可用于测试`
++ 导入项目(Eclipse Import)  
+`点击Eclipse.File -> Import`，选择`Maven -> Existing Maven Projects`  
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png/maven_modules.png" width="100%"/>  
++ 初始项目  
+`由于构建时已划分模块，需将各模块安装至Maven仓库以供后续开发中能互相引用`  
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png/maven_modules.png" width="100%"/>  
