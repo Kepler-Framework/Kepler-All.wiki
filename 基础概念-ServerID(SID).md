@@ -1,6 +1,6 @@
 + SID是什么  
 	+ SID指当前服务进程在整个分布式环境中的唯一ID
-	+ SID变动将会影响到@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]的统计结果
+	+ SID变动将会影响@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]的统计结果
 + SID做什么  
 `考虑以下场景`
 	+ Server A在T1时间正常运行，并且向Kepler Collect回收数据
