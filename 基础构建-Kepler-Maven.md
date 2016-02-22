@@ -34,4 +34,8 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_modules.png" width="100%"/>  
 + 初始项目  
 `由于构建时已划分模块，需将各模块安装至Maven仓库以供后续开发中能互相引用`  
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_modules.png" width="100%"/>  
+	+ 进入工程目录  
+	+ mvn clean install -DskipTests  
+	`开始聚合构建`
+		+ 为什么需要-DskipTests  
+		`Kepler Maven创建工程时会自动为Client包创建JUnit并尝试连接服务进行测试，初始时需要跳过`
