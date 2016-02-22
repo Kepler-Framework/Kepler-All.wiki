@@ -30,6 +30,7 @@
 			+ 2，灰度Client流量，并将请求标记为Tag=gray。@See[<a href="">TagFilter</a>]
 			+ 3，观察Client流量  
 			+ 4，灰度Host2/3，重复步骤(2，3)
-			+ 5，灰度成功后，当前状态为Client所有流量均标记为Tag=gray，TestApp3所有服务均标记为Tag=gray  
+			+ 5，灰度成功后  
+			`当前状态为Client所有流量均标记为Tag=gray，TestApp3所有服务均标记为Tag=gray`  
 			+ 6，切换TestApp3所有服务关闭标记(No Tag)
 			+ 7，关闭Client灰度     
