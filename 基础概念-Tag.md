@@ -18,4 +18,5 @@
 			+ 观察@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]直到一定时间内没有任何请求进入该服务
 			+ Kill -9
 	+ 灰度发布
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_gray.png" width="100%"/> 
 	+ 环境隔离
