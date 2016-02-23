@@ -6,10 +6,8 @@
 	+ 如果标记Tag=C，`由于Tag C所属服务集群不存在`则请求效果等同于不标记Tag 
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width=85%"/>  
 <br></br>
-<br></br>
 + 传递性，当调用链路某一步被标记Tag后，余下调用链路均会被标记该Tag  
 @See[灰度发布]  
-<br></br>
 <br></br>
 + 场景举例
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E5%AE%89%E5%85%A8%E5%85%B3%E9%97%AD">安全关闭</a>]  
