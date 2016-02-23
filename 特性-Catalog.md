@@ -3,17 +3,17 @@
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/catalog.png" width="85%"/>  
 	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/catalog">示例下载</a>, 可用于对照以下流程 
  	+ 为不同用途服务发布不同Catalog以隔离用途  
- 	 	+ `service1`
+ 	 	+ `发布service1`
  	 	```
  	 	@Autowired(catalog = "token")
  	 	public class TestAppImpl implements TestApp
  	 	```
- 	 	+ `service2`
+ 	 	+ `发布service2`
  	 	```
  	 	@Autowired(catalog = "valid")
  	 	public class TestAppImpl implements TestApp
  	 	```
- 	 	+ `service3`
+ 	 	+ `发布service3`
  	 	```
  	 	@Autowired(catalog = "log")
  	 	public class TestAppImpl implements TestApp
