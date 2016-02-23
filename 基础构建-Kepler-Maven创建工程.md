@@ -1,5 +1,5 @@
 + 如何安装
-	+ Clone Git项目至本地 
+	+ Clone Git项目至本地   
 	`git clone https://github.com/Kepler-Framework/Kepler-Maven`
 	+ 进入Kepler-Maven目录  
 	`cd Kepler-Maven`
