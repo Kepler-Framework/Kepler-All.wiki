@@ -1,9 +1,9 @@
 `通过将服务按不同特性标记以支持特定调用`
-+ 假定服务按用途划分为No Tag(Main)，Tag A，Tag B
-	+ 不指定Tag时将定位到No Tag(Main)服务集群
-	+ 若指定Tag=A时将定位到Tag A服务集群
-	+ 若指定Tag=B时将定位到Tag B服务集群
-	+ 若指定Tag=C时，`由于Tag所属集群不存在`依然使用No Tag(Main)集群   
++ 假定服务按用途划分为不标记(默认)，Tag A，Tag B
+	+ 不标记Tag在请求将发送至所有不标记Tag的服务集群(也就是默认服务集群)
+	+ 如果标记Tag=A则请求将发送至所有标记为Tag A的服务集群
+	+ 如果标记Tag=B则请求将发送至所有标记为Tag B的服务集群
+	+ 如果标记Tag=C，`由于Tag C所属服务集群不存在`则请求将发送至所有不标记Tag的服务集群(同不标记Tag)   
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width=80%"/>  
 <br></br>
 <br></br>
