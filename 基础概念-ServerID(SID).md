@@ -5,7 +5,7 @@
 <br></br>
 + SID做什么  
 `考虑以下场景`
-	+ Server A在T1时间正常运行，并且向Kepler Collect回收数据
+	+ Server A在T1时间正常运行，并且向@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Collect</a>]回收数据
 	+ Server A在T2时间事故停机，停止向Kepler Collect回收数据
 	+ Server A在T3时间恢复运行，恢复向Kepler Collect回收数据  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/sid.png" width="80%"/>  
