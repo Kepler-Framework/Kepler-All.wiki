@@ -12,10 +12,10 @@
 <br></br>
 + 传统的接口模式在分布式环境下的困扰   
 `原本良好的设计在分布式环境中可能完全失效了。`
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/distribution.png" width="100%"/>   
 	+ 服务调用者如何与服务建立联系？
 	+ 服务调用者该使用服务什么版本？
 	+ 如果是更高级别抽象接口(如Filter)，服务调用者如何按需索取？
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/distribution.png" width="100%"/>  
 <br></br>
 <br></br>
 + Kepler Service是什么
