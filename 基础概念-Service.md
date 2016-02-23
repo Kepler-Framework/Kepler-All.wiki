@@ -24,7 +24,7 @@
 	`等同于单机接口的契约`
 	+ Version：
 	`服务发布/订阅版本`
-	+ Catalog：
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Catalog">Catalog</a>]：
 	`服务所属目录`
 	+ 以@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Catalog">通知服务</a>]案例描述Version和Catalog：
 		+ `原始需求，使用普通邮件通知表示为catalog=mail&version=0.0.1`
