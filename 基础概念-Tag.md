@@ -22,7 +22,7 @@
 			+ 观察@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]直到一定时间内没有任何请求进入该服务
 			+ Kill -9
 	+ 灰度发布  
-		+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray">示例下载</a>, 可用于对照以下流程  
+		+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray">示例下载</a>, 可用于对照以下流程。@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-gray/README.md">测试步骤</a>]  
 	`考虑以下场景`  
 		+ 1，Client调用@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server1">TestApp1</a>]接口
 		+ 2，TestApp1接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server2">TestApp2</a>]接口
