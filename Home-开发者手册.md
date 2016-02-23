@@ -105,10 +105,4 @@ git clone https://github.com/Kepler-Framework/Kepler
 * 序列化策略可以通过动态配置在线修改。
 * 应用场景
 	* Hessian序列化特点是压缩比高、序列化时间长；Jackson序列化的特点是压缩比低、序列化时间快。
-	* 当服务的带宽不是瓶颈，但对服务的响应时间要求较高时，可以使用Jackson序列化；反之当服务端流量上升，对带宽形成压力时就可以动态切成Hessian序列化
-
-
-* @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki">Home</a>]
-* @See[<a href="">使用者手册</a>]
-* @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/开发者手册">开发者手册</a>]
-* @See[<a href="">管理员手册</a>]
+	* 当服务的带宽不是瓶颈，但对服务的响应时间要求较高时，可以使用Jackson序列化；反之当服务端流量上升，对带宽形成压力时就可以动态切成Hessian序列化  
