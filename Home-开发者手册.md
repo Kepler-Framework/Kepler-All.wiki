@@ -61,7 +61,7 @@ git clone https://github.com/Kepler-Framework/Kepler
 ### [客户端调用](id:客户端调用)
 * Ack概念
 	
-	客户端的调用在Netty线程里是不阻塞的，为了等待服务端的结果返回，需要将等待的逻辑从Netty的IO线程中分离开来。Ack是回执，客户端调用在业务线程，他把把回执放入容器中，同时将请求发给Netty；服务端有返回时，将结果填充到相应的Ack中。从而实现等待逻辑与Netty线程的分离。
+	客户端的调用在Netty线程里是不阻塞的，为了等待服务端的结果返回，需要将等待的逻辑从Netty的IO线程中分离开来。Ack是回执，客户端调用在业务线程，他会把回执放入容器中，同时将请求发给Netty；服务端有返回时，将结果填充到相应的Ack中。从而实现等待逻辑与Netty线程的分离。
 
 * 同步调用
 	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/dev_guide/client_invoke.png" width="100%"/>
@@ -74,7 +74,7 @@ git clone https://github.com/Kepler-Framework/Kepler
 	
 ### [暴露服务](id:暴露服务)
 
-* 服务端的服务实例需要暴露，使得客户端可以调用。服务的实例信息存储在Zookeeper上
+* 服务端的服务实例需要暴露，使得客户端可以调用。服务实例的元信息（服务类型、标签、优先级等信息）存储在Zookeeper上
 	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/dev_guide/exported.png" width="100%"/>
 	* ProxyInvoker: 代理类
 	* Context: 存放服务的容器	
@@ -91,11 +91,11 @@ git clone https://github.com/Kepler-Framework/Kepler
 * 动态Config
 	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/dev_guide/dynamic_config.png" width="100%"/>
 
-	* Zookeeper上会存一份服务的配置信息。当Zookeeper上节点的内容发生变化时会通知相关的配置变更组件。变化的一组配置项记为$$${X_1,X_2, X_3}$$$。配置项$$${X_a}$$$的回调方法记为$$${Ma}$$$
+	* Zookeeper上会存一份服务的配置信息。当Zookeeper上配置节点的内容发生变化时会通知相关的配置变更组件。变化的一组配置项记为X1,X2,X3。配置项Xa的回调方法记为Ma。
 	
-	* 配置变化处理组件后会调用每个配置项的回调方法。对于每个变化的配置项$$${X_a}$$$，都会执行他的回调方法$$${M_a}$$$
+	* 配置变化处理组件后会调用每个配置项的回调方法。对于每个变化的配置项Xa，执行对应的回调方法Ma。
 	
-	* 配置变更回调后，通知ConfigAware变更完成
+	* 配置变更回调后，通知ConfigAware变更完成。
 
 
 ### [序列化策略](id:序列化策略)
@@ -105,4 +105,4 @@ git clone https://github.com/Kepler-Framework/Kepler
 * 序列化策略可以通过动态配置在线修改。
 * 应用场景
 	* Hessian序列化特点是压缩比高、序列化时间长；Jackson序列化的特点是压缩比低、序列化时间快。
-	* 当服务的带宽不是瓶颈，但对服务的响应时间要求较高时，可以使用Jackson序列化；反之当服务端流量上升，对带宽形成压力时就可以动态切成Hessian序列化  
+	* 当服务的带宽不是瓶颈，但对服务的响应时间要求较高时，可以使用Jackson序列化；反之当服务端流量上升，对带宽形成压力时就可以动态切换成Hessian序列化。
