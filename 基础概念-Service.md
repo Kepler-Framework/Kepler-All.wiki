@@ -15,7 +15,7 @@
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/distribution.png" width="100%"/>   
 	+ 服务调用者如何与服务建立联系？
 	+ 服务调用者该使用服务什么版本？
-	+ 如果是@See[<a href="">更高级别的抽象接口</a>](如Filter)，服务调用者如何按需索取？
+	+ 如果是@See[<a href="-">更高级别的抽象接口</a>](如Filter)，服务调用者如何按需索取？
 <br></br>
 <br></br>
 + Kepler Service是什么
