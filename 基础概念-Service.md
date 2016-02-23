@@ -8,12 +8,16 @@
 	+ Invoker
 	`通过契约申明的条件(参数/返回值)完成调用`
 `从以上案例也可以看出，接口可能存在多种实现。而使用者也会选择接口的特定实现进行调用。`
+<br></br>
+<br></br>
 + 分布式环境下的困扰
 `原本良好的单机模式设计放到分布式环境中可能就完全失效了。`
 	+ 服务调用者如何与服务建立联系？
 	+ 服务调用者该使用服务什么版本？
 	+ 如果是更高级别抽象接口(如Filter)，服务调用者如何按需索取？
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/distribution.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/distribution.png" width="100%"/>  
+<br></br>
+<br></br>
 + Kepler Service是什么
 `Kepler环境中Service为服务的抽象表示，完整的Service由以下组成：`
 	+ Service Interface
@@ -26,6 +30,8 @@
 		+ `原始需求，使用普通邮件通知表示为catalog=mail&version=0.0.1`
 		+ `迭代需求，使用标题邮件通知表示为catalog=mail&version=0.0.2`
 		+ `新增需求，使用推送消息通知表示为catalog=push&version=0.0.1`
+<br></br>
+<br></br>
 + Service在发布与订阅中的作用
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/service.png" width="100%"/>
 	+ 发布/订阅过程中，Service表示为某个接口在Version+Catalog维度上的唯一标识
