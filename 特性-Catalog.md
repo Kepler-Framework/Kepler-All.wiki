@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/catalog.png" width="85%"/>  
 
 + 与@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Tag">Tag</a>]的区别
-	+ Catalog：
+	+ Catalog：  
 	`静态筛选`。从注册中心筛选符合条件的服务并建立连接
-	+ Tag：
+	+ Tag：  
 	`动态筛选`。从已建立连接@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Service-Instance-&-Host">Host</a>]筛选符合条件服务并发送请求
