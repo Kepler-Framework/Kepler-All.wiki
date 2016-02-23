@@ -19,6 +19,7 @@
  	 	public class TestAppImpl implements TestApp
  	 	```
  	+ 引入不同用途的服务(@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/catalog/modules/client/src/test/resources/kepler-runtime.xml">ImportedServiceFactory</a>])
+<br></br>
 + 与@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Tag">Tag</a>]的区别
 	+ Catalog：  
 	`静态筛选`。从注册中心筛选符合条件的服务并建立连接
