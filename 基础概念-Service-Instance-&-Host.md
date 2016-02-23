@@ -8,4 +8,4 @@
 	`多服务共同发布`
 	+ 物理主机可以启动多个Host  
 	`单机多进程`
-	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/host.png" width="100%"/>
+	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/host.png" width="90%"/>
