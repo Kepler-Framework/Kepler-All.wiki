@@ -1,8 +1,8 @@
-+ 准备完整的工程   
++ 准备工程或@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%9E%84%E5%BB%BA-Kepler-Maven">Kepler Maven</a>]创建工程      
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_init.png" width="70%"/>    
-`工程以Maven为构建骨架`
+<br></br>
 + 启动工程(exec:java)
-	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/debug-init">示例下载</a>, 可用于对照以下流程
+	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/debug-init">示例下载</a>, 可用于对照以下流程  
 	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/debug_exec_java.png" width="100%"/>
 	+ -Dexec.mainClass=com.kepler.main.impl.Start  
 	`内置服务器(Netty)的启动入口`
