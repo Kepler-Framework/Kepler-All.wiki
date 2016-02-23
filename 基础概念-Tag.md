@@ -4,7 +4,7 @@
 	+ 若指定Tag=A时将定位到Tag A服务集群
 	+ 若指定Tag=B时将定位到Tag B服务集群
 	+ 若指定Tag=C时，`由于Tag所属集群不存在`依然使用No Tag(Main)集群   
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width=100%"/>  
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width=80%"/>  
 + 传递性，当调用链路某一步被标记后，余下调用链路均会被指定Tag。@See[灰度发布]  
 + 场景举例
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E5%AE%89%E5%85%A8%E5%85%B3%E9%97%AD">安全关闭</a>]  
