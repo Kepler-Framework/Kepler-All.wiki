@@ -30,11 +30,15 @@
 	`假设TestApp3部署3台服务，如何进行灰度升级？`
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_gray.png" width="100%"/> 
 		+ 方案:  
-			+ 1，更新Host1中TestApp3服务，并标记为Tag=gray
-			+ 2，灰度Client流量，并将请求标记为Tag=gray。@See[<a href="">TagFilter</a>]
-			+ 3，观察Client流量  
-			+ 4，灰度Host2/3，重复步骤(2，3)
+			+ 1，更新Host1中TestApp3服务，并标记为Tag=gray  
+			`此时Host1->TestApp3将不会有请求进入` 
+			+ 2，开启Client灰度流量，并将灰度请求标记为Tag=gray。@See[<a href="">TagFilter</a>]
+			`此时Host1—>TestApp3将有部分灰度请求进入(取决于Client的灰度力度)`
+			+ 3，观察Client灰度流量  
+			+ 4，灰度Host2->TestApp3和Host3->TestApp3，重复步骤(2，3)
+			`更新Host2->TestApp3后观察Client流量，如无异常则将Client灰度力度切换为100%，此时Host3将不会有请求进入` 
 			+ 5，服务发布完毕    
-			`当前状态为Client所有流量均标记为Tag=gray，TestApp3所有服务均标记为Tag=gray`  
-			+ 6，关闭TestApp3所有服务标记(No Tag)
-			+ 7，关闭Client灰度     
+			`此时TestApp3所有Host均标记为Tag=gray，Client所有流量均标记为Tag=gray`  
+			+ 6，关闭TestApp3所有服务标记(切换为默认)  
+			+ 7，关闭Client灰度流量
+     
