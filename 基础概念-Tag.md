@@ -7,7 +7,8 @@
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width=90%"/>  
 <br></br>
 <br></br>
-+ 传递性，当调用链路某一步被标记后，余下调用链路均会被指定Tag。@See[灰度发布]  
++ 传递性，当调用链路某一步被标记Tag后，余下调用链路均会被标记该Tag  
+@See[灰度发布]  
 <br></br>
 <br></br>
 + 场景举例
