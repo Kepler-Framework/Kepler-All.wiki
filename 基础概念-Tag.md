@@ -4,7 +4,7 @@
 	+ 如果标记Tag=A则请求将发送至所有标记为Tag A的服务集群
 	+ 如果标记Tag=B则请求将发送至所有标记为Tag B的服务集群
 	+ 如果标记Tag=C，`由于Tag C所属服务集群不存在`则请求效果等同于不标记Tag 
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width=100%"/>  
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width=90%"/>  
 <br></br>
 <br></br>
 + 传递性，当调用链路某一步被标记后，余下调用链路均会被指定Tag。@See[灰度发布]  
