@@ -20,7 +20,7 @@
 <br></br>
 + Kepler Service是什么   
 `Service是服务在分布式环境中的抽象表示，完整的Service由以下组成：`
-	+ Service Interface：  
+	+ Service Interface： 
 	`等同于单机接口的契约`
 	+ Version：
 	`服务发布/订阅版本`
