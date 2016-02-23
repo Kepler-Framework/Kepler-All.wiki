@@ -19,15 +19,15 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_create.png" width="100%"/>
 + 目录结构  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_project.png" width="100%"/>
-	+ modules  
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules">modules</a>]  
 	`Maven聚合构建`
-	+ parent  
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/parent">parent</a>]  
 	`项目共同配置，如需要引入的依赖包`
-	+ interface  
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/interface">interface</a>]  
 	`服务接口`
-	+ service  
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/service">service</a>]  
 	`服务实现`
-	+ client  
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/client">client</a>]  
 	`服务客户端，可用于测试`
 + 导入项目(Eclipse Import)  
 `点击Eclipse.File -> Import`，选择`Maven -> Existing Maven Projects`    
