@@ -18,13 +18,13 @@
 	+ 如果是@See[<a href="-">更高级别的抽象接口</a>](如Filter)，服务调用者如何按需索取？
 <br></br>
 <br></br>
-+ Kepler Service是什么
-`Kepler环境中Service为服务的抽象表示，完整的Service由以下组成：`
-	+ Service Interface
++ Kepler Service是什么   
+`Service是服务在分布式环境中的抽象表示，完整的Service由以下组成：`
+	+ Service Interface：  
 	`等同于单机接口的契约`
-	+ Version
+	+ Version：
 	`服务发布/订阅版本`
-	+ Catalog
+	+ Catalog：
 	`服务所属目录`
 	+ 以通知服务案例描述Version和Catalog属性：
 		+ `原始需求，使用普通邮件通知表示为catalog=mail&version=0.0.1`
