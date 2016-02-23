@@ -9,7 +9,7 @@
 	+ Server A在T2时间故障停机，停止向@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Collect</a>]回收数据
 	+ Server A在T3时间恢复运行，恢复向@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Collect</a>]回收数据  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/sid.png" width="80%"/>  
-`由于SID分布式环境中唯一的语义特性，保证以上场景发生后Server A回收数据的完整性和延续性`
+`利用SID分布式环境中唯一的(语义)特性，可以保证以上场景发生后Server A后续回收数据的延续性`
 <br></br>
 <br></br>
 + SID的生成
