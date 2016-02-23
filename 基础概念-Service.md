@@ -26,7 +26,7 @@
 	`服务发布/订阅版本`
 	+ Catalog：
 	`服务所属目录`
-	+ 以@See[<a href="">通知服务</a>]案例描述Version和Catalog：
+	+ 以@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Catalog">通知服务</a>]案例描述Version和Catalog：
 		+ `原始需求，使用普通邮件通知表示为catalog=mail&version=0.0.1`
 		+ `迭代需求，使用标题邮件通知表示为catalog=mail&version=0.0.2`
 		+ `新增需求，使用推送消息通知表示为catalog=push&version=0.0.1`
