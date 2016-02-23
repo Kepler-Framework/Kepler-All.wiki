@@ -36,7 +36,8 @@
 			`此时Host1—>TestApp3将有部分灰度请求进入(取决于Client的灰度力度)`
 			+ 3，观察Client灰度流量    
 			+ 4，灰度Host2->TestApp3和Host3->TestApp3，重复步骤(2，3)  
-			`更新Host2->TestApp3后如无异常则将Client灰度力度切换为100%，此时Host3将不会有请求进入` 
+			`更新Host2->TestApp3后如无异常则将Client灰度力度切换为100%`
+			`此时Host3将不会有请求进入` 
 			+ 5，服务发布完毕     
 			`此时TestApp3所有Host均标记为Tag=gray，Client所有流量均标记为Tag=gray`  
 			+ 6，关闭TestApp3所有服务标记(切换为默认)    
