@@ -1,11 +1,11 @@
 + 传统的接口模式
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tradition.png" width="100%"/>
 `以上是一个良好的基于接口依赖的设计。`
-	+ Service Interface
+	+ Service Interface  
 	`定义了接口契约`
-	+ Service Impl
-	`实现了接口实现`
-	+ Invoker
+	+ Service Impl  
+	`实现了接口`
+	+ Invoker  
 	`通过契约申明的条件(参数/返回值)完成调用`
 `从以上案例也可以看出，接口可能存在多种实现。而使用者也会选择接口的特定实现进行调用。`
 <br></br>
