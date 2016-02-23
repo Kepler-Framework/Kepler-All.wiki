@@ -38,4 +38,4 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 	+ mvn clean install -DskipTests    
 	`开始聚合构建`
 		+ 为什么需要-DskipTests  
-		Kepler Maven创建工程时会自动为@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/client/src/test/java/com/kepler/MainTest.java">Client</a>]创建JUnit并尝试连接服务进行测试，初始时需要跳过
+		Kepler Maven创建工程时会为@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/client/src/test/java/com/kepler/MainTest.java">Client</a>]创建JUnit并尝试连接服务进行测试，初始时需要跳过
