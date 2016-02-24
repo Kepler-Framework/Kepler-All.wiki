@@ -29,4 +29,7 @@ com.kepler.config.Profile.enabled=true</a>]
 		<constructor-arg index="1" value="timeout" />
 	</bean>
 	```
-	`显示的指定Profile为Timeout`
+	`明确指定Profile为Timeout，并可以使用该Profile指定相关配置`   
+	```
+	timeout.com.kepler.ack.impl.AckFuture.timeout=2000
+	```
