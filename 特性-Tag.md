@@ -16,7 +16,8 @@
 <br></br>
 + 如何指定动态Tag
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-dynamic">示例下载</a>], 可用于对照以下流程
-	+ 通过@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-dynamic/modules/client/src/test/java/com/kepler/MainTest.java"> HeadersContext.get().put(Host.TAG_KEY, "kepler")</a>], 可以在运行期间动态修改下次请求的Tag   
+	+ 通过@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-dynamic/modules/client/src/test/java/com/kepler/MainTest.java"> HeadersContext.get().put(Host.TAG_KEY, 标签)</a>]   
+	`可以在运行期间修改下次请求的Tag`  
 
 <br></br>
 + TagFilter与Http服务
