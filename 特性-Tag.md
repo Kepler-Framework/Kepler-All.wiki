@@ -10,7 +10,6 @@
 		+ 通过指定配置@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-static/modules/client/src/test/resources/kepler.conf">com.kepler.host.host.tag=kepler=true</a>]开启全局Tag为kepler  
 	+ 指定Profile Tag
 		+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Profile">Profile</a>]
-		+ ww
 <br></br>
 + 如何指定动态Tag
 <br></br>
