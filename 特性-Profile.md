@@ -17,11 +17,11 @@ com.kepler.config.Profile.enabled=true</a>]
 <br></br>
 + Profile如何分组  
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/profile-group">示例下载</a>], 可用于对照以下流程  
-	+ 如果需要为多个服务指定相同的Profile，可以通过：
+	+ 如果需要为多个服务指定相同的Profile，可以通过： 
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/profile-group">示例下载</a>]
 	```
 		<bean id="test2" class="com.kepler.service.imported.ImportedServiceFactory" parent="kepler.service.imported.abstract">
-		<constructor-arg index="0" value="com.kepler.TestApp2" />
-		<constructor-arg index="1" value="timeout" />
-	</bean>
+			<constructor-arg index="0" value="com.kepler.TestApp2" />
+			<constructor-arg index="1" value="timeout" />
+		</bean>
 	```
