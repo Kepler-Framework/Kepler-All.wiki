@@ -25,3 +25,5 @@
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Tag">灰度发布</a>]  
 	+ 开启TagFilter后通过     
 	`curl http://127.0.0.1:6789/?_kepler.tag=kepler&access=HELLO`，调整Tag为kepler   
+	+ 通过参数配置可以调Request中指定参数    
+	`com.kepler.connection.http.TagFilter.key=_kepler.tag`   
