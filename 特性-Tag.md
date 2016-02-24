@@ -4,7 +4,11 @@
   	+ Tag依赖于Header传递，由于Header默认关闭，通过：
   	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-static/modules/client/src/test/resources/kepler.conf">com.kepler.header.Headers.enabled=true</a>]开启  
 <br></br>
-<br></br>
 + 如何指定静态Tag  
+	+ 指定全局Tag
+		+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-static">示例下载</a>, 可用于对照以下流程
+		+ 通过指定配置@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-static/modules/client/src/test/resources/kepler.conf">com.kepler.host.host.tag=kepler=true</a>]开启全局Tag为kepler  
+<br></br>
 + 如何指定动态Tag
+<br></br>
 + TagFilter与Http服务
