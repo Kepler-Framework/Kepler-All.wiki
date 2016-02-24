@@ -8,6 +8,7 @@
 		+ 如果指Profile：
 			@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/profile/modules/client/src/test/resources/kepler.conf">com.kepler.TestApp2.com.kepler.ack.impl.AckFuture.timeout=2000</a>]则：   
    		@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/profile/modules/interface/src/main/java/com/kepler/TestApp1.java">TestApp1</a>]超时为10000ms，@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/profile/modules/interface/src/main/java/com/kepler/TestApp2.java">TestApp2</a>]超时为2000ms  
+<br></br>
 + Profile如何开启  
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/profile">示例下载</a>], 可用于对照以下流程  
 	+ 默认Profile是关闭的，可以通过以下配置开启   
