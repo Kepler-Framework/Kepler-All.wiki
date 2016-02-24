@@ -23,5 +23,5 @@
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-filter">示例下载</a>], 可用于对照以下流程    
 	+ 如果Client为Web服务器，而Tag需要根据Http Requset进行动态的调整`  
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Tag">灰度发布</a>]  
-	+ 可以通过@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/connection/http/TagFilter.java">TagFilter</a>](extends HttpFilter)动态调整    
-	`curl "http://127.0.0.1:6789/?_kepler.tag=kepler&access=HELLO"`，_keper.tag表示需要调整的Tag  
+	+ 开启TagFilter后通过     
+	curl "http://127.0.0.1:6789/?`_kepler.tag=kepler`&access=HELLO"`，调整Tag为kepler   
