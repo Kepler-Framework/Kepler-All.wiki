@@ -26,3 +26,4 @@
 + 适用场景  
 	+ 聚合菜单
 <img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_menu.png"/>
+	`如果新增模块，则仅需实现对应服务接口并标记Tag后发布，原客户端即可加载数据`   
