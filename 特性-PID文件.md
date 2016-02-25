@@ -11,7 +11,7 @@
 	```
 		com.kepler.main.impl.StartPID.conflict=true
 	```
-+ 如果当前进程不发布任何服务(不启动Server)，则不会产生PID文件     
++ 如果当前进程不发布任何服务(不启动Server)，则不会创建PID文件     
 + 通过以下参数配置修改创建文件的前缀名称：
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/pid">示例下载</a>], 可用于对照以下流程  
 	```
