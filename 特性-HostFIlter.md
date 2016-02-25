@@ -1,4 +1,4 @@
 + @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E8%B7%AF%E7%94%B1%E7%AD%96%E7%95%A5">路由策略</a>]  
 + 进入路由策略之前，可以选择性的对@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Service-Instance-&-Host">Host</a>]进行过滤    
-	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/debug-init">示例下载</a>, 可用于对照以下流程  
+	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/filter-host">示例下载</a>, 可用于对照以下流程  
 	+ 实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/filter-host/modules/client/src/main/java/com/kepler/PortHostFilter.java">HostFilter</a>]并注册进容器@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/filter-host/modules/client/src/test/resources/kepler-runtime.xml">HostFilter</a>]即可加载   
