@@ -25,8 +25,10 @@
 	+ 当实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/7afbed085a0b5d8adbafb20cc3ed2613f8bf1a0b/forkjoin-customer/modules/client/src/main/java/com/kepler/demo/MyForker.java">Forker</a>]或@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/7afbed085a0b5d8adbafb20cc3ed2613f8bf1a0b/forkjoin-customer/modules/client/src/main/java/com/kepler/demo/MyJoiner.java">Joiner</a>]的Bean注册进@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/7afbed085a0b5d8adbafb20cc3ed2613f8bf1a0b/forkjoin-customer/modules/client/src/test/resources/kepler-runtime.xml">容器</a>]既可使用   
 + 适用场景  
 	+ 聚合菜单
-<img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_menu.png"/>
+<img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_menu.png" width="90%"/> 
 	`Joiner使用聚合策略，聚合更多菜单`    
 	+ 选择架构
-<img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_price.png"/>
+<img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_price.png" width="90%"/> 
 	`Joiner使用排序策略，选择更低价格`   
++ 注意事项
+`由于底层采用@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Tag">Tag</a>实现，如果指定Tag服务集群不存在则会转而请求不标记Tag的服务集群   
