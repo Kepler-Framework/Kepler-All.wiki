@@ -5,5 +5,10 @@
 	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/mock">示例下载</a>, 可用于对照以下流程  
 	+ 通过以下配置开启：
 	```
-		com.kepler.mock.impl.DefaultMockerContext.mock
+		com.kepler.mock.impl.DefaultMockerContext.mock=true
+	```   
+	+ 或开启Profile
+	```
+		com.kepler.config.Profile.enabled=true   
+		com.kepler.TestApp2.com.kepler.mock.impl.DefaultMockerContext.mock=true   
 	```   
