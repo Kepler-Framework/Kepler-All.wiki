@@ -7,7 +7,7 @@
 		<import resource="classpath:kepler-protocol-jsr303-client.xml" />
 		```  
 	+ 服务端校验   
-		+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/validation-service">示例下载</a>, 可用于对照以下流程  
+		+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/validation-server">示例下载</a>, 可用于对照以下流程  
 		+ 内置实现(Jsr303)引入kepler-protocol-jsr303-service.xml即可加载     
 		```
 		<import resource="classpath:kepler-protocol-jsr303-service.xml" />
