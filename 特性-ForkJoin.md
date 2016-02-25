@@ -10,6 +10,6 @@
 + 前提条件   
 	+ 开启Header    
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.header.Headers.enabled=true</a>]   
-	+ 开启ForkJoin   
-	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.invoker.forkjoin.impl.ForkJoinInvoker.actived</a>]    
+	+ 激活ForkJoin   
+	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.invoker.forkjoin.impl.ForkJoinInvoker.actived=true</a>]    
  
