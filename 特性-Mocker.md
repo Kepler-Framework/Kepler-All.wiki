@@ -12,4 +12,4 @@
 		com.kepler.config.Profile.enabled=true   
 		com.kepler.TestApp2.com.kepler.mock.impl.DefaultMockerContext.mock=true   
 	```   
-	+ 实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/mock/modules/client/src/main/java/com/kepler/demo/MockTest1App.java">Mocker</a>]并注册进@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/mock/modules/client/src/test/resources/kepler-runtime.xml">容器</a>]
+	+ 实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/mock/modules/client/src/main/java/com/kepler/demo/MockTest1App.java">Mocker</a>]并注册进@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/mock/modules/client/src/test/resources/kepler-runtime.xml">容器</a>]即可加载  
