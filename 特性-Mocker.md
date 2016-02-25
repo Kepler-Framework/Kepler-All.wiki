@@ -3,3 +3,7 @@
 + 如果开启@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/mock/Mocker.java">Mocker</a>]则服务会将无法路由的请求转发并获取本地模拟结果
 + 如何开启
 	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/mock">示例下载</a>, 可用于对照以下流程  
+	+ 通过以下配置开启：
+	```
+		com.kepler.mock.impl.DefaultMockerContext.mock
+	```   
