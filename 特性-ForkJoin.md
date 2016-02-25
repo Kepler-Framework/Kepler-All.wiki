@@ -27,7 +27,7 @@
 	+ 聚合菜单
 <img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_menu.png" width="90%"/>   
 	`Joiner使用聚合策略，聚合更多菜单`    
-	+ 选择架构
+	+ 选择价格   
 <img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_price.png" width="90%"/>   
 	`Joiner使用排序策略，选择更低价格`   
 + 注意事项   
