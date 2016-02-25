@@ -26,4 +26,7 @@
 + 适用场景  
 	+ 聚合菜单
 <img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_menu.png"/>
-	`如果新增模块，则仅需实现对应服务接口并标记Tag后发布，原客户端即可加载数据`   
+	`Joiner使用聚合策略，聚合更多菜单`    
+	+ 选择架构
+<img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_price.png"/>
+	`Joiner使用排序策略，选择更低价格`   
