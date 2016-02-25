@@ -18,7 +18,7 @@
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.TestApp.com.kepler.invoker.forkjoin.impl.ForkJoinInvoker.tags=tag_a</a>] 
 + 自定义Foker/Joiner  
 	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/forkjoin-customer">示例下载</a>, 可用于对照以下流程   
-	+ 通过Fork，Join属性指定策略    
+	+ 通过Fork，Join属性指定策略(或默认@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/invoker/forkjoin/impl/Forker4Equals.java">Foker</a>]和@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/invoker/forkjoin/impl/Joiner4Complex.java">Joiner</a]      
 	```   
 	@ForkJoin(fork = "my.forker", join = "my.joiner")   
 	```     
