@@ -30,5 +30,5 @@
 	+ 选择架构
 <img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_price.png" width="90%"/> 
 	`Joiner使用排序策略，选择更低价格`   
-+ 注意事项
++ 注意事项   
 `由于底层采用@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Tag">Tag</a>实现，如果指定Tag服务集群不存在则会转而请求不标记Tag的服务集群   
