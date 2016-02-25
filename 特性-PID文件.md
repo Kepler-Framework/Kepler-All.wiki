@@ -11,3 +11,9 @@
 	```
 		com.kepler.main.impl.StartPID.conflict=true
 	```
++ 如果当前进程非@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Service-Instance-&-Host">Host</a>]进程(比如没有任何服务的纯Client端)，则不会产生PID文件     
++ 通过以下参数配置修改创建文件的前缀名称：
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/pid">示例下载</a>], 可用于对照以下流程  
+	```
+		com.kepler.main.impl.StartPID.file=pid
+	```
