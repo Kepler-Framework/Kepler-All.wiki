@@ -8,7 +8,7 @@
 	`内置服务器(Netty)的启动入口`
 	+ -Dcom.kepler.main.impl.start.xml=kepler-service.xml  
 	`服务启动配置`	
-		+ (可选的)在<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/debug-init/src/main/java/kepler.conf">kepler.conf</a>中指定服务启动配置  
+		+ (可选的)在@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/debug-init/src/main/java/kepler.conf">kepler.conf</a>]中指定服务启动配置  
 		```
 			...
 			com.kepler.main.impl.start.xml=kepler-service.xml
