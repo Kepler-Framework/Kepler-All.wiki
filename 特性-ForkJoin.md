@@ -16,4 +16,8 @@
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.invoker.forkjoin.impl.ForkJoinInvoker.tags=tag_a;tag_b;tag_c</a>]   
 	`可(强)选(制)的需要为所使用的Tags指定Profile，否则将使用全局统一Tags`    
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.TestApp.com.kepler.invoker.forkjoin.impl.ForkJoinInvoker.tags=tag_a</a>] 
- 
++ 自定义Foker/Joiner  
++ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/forkjoin-customer">示例下载</a>, 可用于对照以下流程    
+```   
+@ForkJoin(fork = "my.forker", join = "my.joiner")   
+```     
