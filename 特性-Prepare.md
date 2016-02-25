@@ -4,3 +4,4 @@
 	```
 		com.kepler.main.Prepare.class=com.kepler.impl.TestPrepare	
 	```
+`实现类必须提供无参默认构造以便初始化`  
