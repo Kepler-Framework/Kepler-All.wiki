@@ -13,4 +13,5 @@
 		<import resource="classpath:kepler-protocol-jsr303-service.xml" />
 		```
 + 自定义实现  
+	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/validation-customer">示例下载</a>, 可用于对照以下流程  
 	+ 通过实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/validation-customer/modules/client/src/test/java/com/kepler/MyValidation.java">RequestValidation</a>]并注册进@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/validation-customer/modules/client/src/test/resources/kepler-runtime.xml">容器</a>]进行加载  
