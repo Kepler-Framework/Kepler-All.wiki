@@ -1,1 +1,1 @@
-jjjjjj
++ 服务请求创建后，如果注册了@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/protocol/RequestValidation.java">RequestValidation</a>]实现类，则会调用并对服务请求进行校验   
