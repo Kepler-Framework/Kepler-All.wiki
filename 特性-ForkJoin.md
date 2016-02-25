@@ -14,4 +14,6 @@
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.invoker.forkjoin.impl.ForkJoinInvoker.actived=true</a>]    
 	+ 配置需要Fork的Tag列表(以;分隔) 
 	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.invoker.forkjoin.impl.ForkJoinInvoker.tags=tag_a;tag_b;tag_c</a>]   
+		+ 可(强)选(制)的需要为所使用的Tags指定Profile，否则将使用全局统一Tags   
+			@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.invoker.forkjoin.impl.ForkJoinInvoker.actived=true</a>] 
  
