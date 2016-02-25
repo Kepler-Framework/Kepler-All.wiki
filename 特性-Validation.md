@@ -1,4 +1,4 @@
 + 请求创建后，注册@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/protocol/RequestValidation.java">RequestValidation</a>]实现类可对其进行参数校验   
-+ Validation分服务端校验或客户端校验
++ Validation分服务端校验或客户端校验，通过实现类@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/protocol/RequestValidation.java">Scope</a>]属性进行加载  
 	+ 客户端校验   
 		+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/debug-init">示例下载</a>, 可用于对照以下流程  
