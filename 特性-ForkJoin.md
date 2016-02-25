@@ -23,3 +23,6 @@
 	@ForkJoin(fork = "my.forker", join = "my.joiner")   
 	```     
 	+ 当实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/7afbed085a0b5d8adbafb20cc3ed2613f8bf1a0b/forkjoin-customer/modules/client/src/main/java/com/kepler/demo/MyForker.java">Forker</a>]或@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/7afbed085a0b5d8adbafb20cc3ed2613f8bf1a0b/forkjoin-customer/modules/client/src/main/java/com/kepler/demo/MyJoiner.java">Joiner</a>]的Bean注册进@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/7afbed085a0b5d8adbafb20cc3ed2613f8bf1a0b/forkjoin-customer/modules/client/src/test/resources/kepler-runtime.xml">容器</a>]既可使用   
++ 适用场景  
+	+ 聚合菜单
+<img src="https://github.com/Kepler-Framework/Kepler-Images/blob/master/forkjoin%20_menu.png"/>
