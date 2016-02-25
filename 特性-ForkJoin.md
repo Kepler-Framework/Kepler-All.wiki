@@ -6,6 +6,9 @@
 + 如何使用   
 	+ 为服务接口定@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/interface/src/main/java/com/kepler/TestApp.java">@ForkJoin</a>]  
 		+ fork为需要使用的@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/invoker/forkjoin/Forker.java">Fork策略</a>]   
-		+ join为需要使用的@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/invoker/forkjoin/Joiner.java">Join策略</a>]   
+		+ join为需要使用的@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/invoker/forkjoin/Joiner.java">Join策略</a>]  
++ 前提条件   
+	+ 开启Header
+	@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/forkjoin/modules/client/src/test/resources/kepler.conf">com.kepler.header.Headers.enabled=true</a>]   
 
  
