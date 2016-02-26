@@ -9,7 +9,9 @@
 	```
 		com.kepler.promotion.impl.DefaultPromotion.times=8
 	```
+	`支持Profile，支持动态参数`    
 	+ 通过以下参数配置指定耗时阀值，默认为1ms
 	```
 		com.kepler.promotion.impl.DefaultPromotion.elapse=1
 	```
+	`支持Profile，支持动态参数`    
