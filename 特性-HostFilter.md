@@ -3,4 +3,4 @@
 	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/filter-host">示例下载</a>, 可用于对照以下流程  
 	+ 实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/filter-host/modules/client/src/main/java/com/kepler/PortHostFilter.java">HostFilter</a>]并注册进@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/filter-host/modules/client/src/test/resources/kepler-runtime.xml">容器</a>]即可加载   
 + 可以通过以下参数配置开启内置定向发送请求过滤器：
-	+ 实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/assume">示例下载</a>, 可用于对照以下流程  
+	+ 实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/assume">示例下载</a>], 可用于对照以下流程  
