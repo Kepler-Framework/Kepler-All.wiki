@@ -9,9 +9,9 @@
 	```
 		com.kepler.promotion.impl.DefaultPromotion.times=8
 	```
-	`支持Profile，支持动态参数`    
+	`支持Profile，支持动态参数。`@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E5%8A%A8%E6%80%81%E5%8F%82%E6%95%B0">动态参数</a>]        
 	+ 通过以下参数配置指定耗时阀值，默认为1ms
 	```
 		com.kepler.promotion.impl.DefaultPromotion.elapse=1
 	```
-	`支持Profile，支持动态参数`    
+	`支持Profile，支持动态参数。`@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E5%8A%A8%E6%80%81%E5%8F%82%E6%95%B0">动态参数</a>]         
