@@ -18,7 +18,7 @@
 用下面命令checkout代码:
 
 ```
-git clone https://github.com/Kepler-Framework/Kepler
+git clone https://github.com/Kepler-Framework/Kepler 这里删掉
 ```
 
 ## 基础概念
@@ -28,7 +28,7 @@ git clone https://github.com/Kepler-Framework/Kepler
 * Kepler中，用HeadersContext来负责每个请求的Header的传播。当A执行B的RPC调用时会把Header信息序列化到请求中，这样B在接受到用户的请求后就可以将A的Header信息反序列化出来，并在调用C时候继续把它传递下去。
 
 	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/dev_guide/header_transition.png" width="100%"/>
-
+讲header的作用，比如传递请求附加信息已实现增强功能 举例安全令牌 讲调用链传播机制 举例trace 不要写实现 headercontext和threadlocal这种不要谈 角度要更高  
 
 ## 框架设计
 ### [服务发现](id:服务发现)
