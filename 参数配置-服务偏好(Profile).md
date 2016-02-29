@@ -1,4 +1,4 @@
-+ 服务偏好(Profile)的作用       
++ 作用       
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/profile">示例下载</a>], 可用于对照以下流程  
 	+ 偏好配置作用于`接口`，覆盖全局配置。
 		+ 比如全局配置：  
