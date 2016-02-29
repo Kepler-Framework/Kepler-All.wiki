@@ -2,7 +2,7 @@
 `HttpFilter存在3种不同用途的实现服务，3种服务均有各自的服务集群。如何组成责任链？`
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/catalog.png" width="85%"/>  
 	+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/catalog">示例下载</a>, 可用于对照以下流程 
- 	+ 通过为`不同用途`服务发布`不同Catalog`以隔离引用    
+ 	+ 通过为`不同用途`服务发布`不同Catalog`以隔离依赖          
  	 	+ `发布service1`
  	 	```
  	 	@Autowired(catalog = "token")
