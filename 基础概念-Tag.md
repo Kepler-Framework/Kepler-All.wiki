@@ -9,7 +9,7 @@
 		+ 如果请求标记Tag=C，`由于Tag C所属服务集群不存在`则请求效果等同于不标记Tag 
 		<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag.png" width=85%"/>  
 <br></br>
-+ 传递性
++ 传递性    
 `当调用链路某一步被标记Tag后，余下调用链路均会被标记该Tag` 
 <br></br>
 + 场景举例
