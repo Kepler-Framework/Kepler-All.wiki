@@ -38,7 +38,7 @@
 			+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray">示例下载</a>], 可用于对照以下流程。@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-gray/README.md">测试步骤</a>] 
 			+ 1，更新Host1中TestApp3服务，并标记为Tag=gray    
 			`此时Host1->TestApp3将不会有请求进入` 
-			+ 2，开启Client灰度流量，并将灰度请求标记为Tag=gray。@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Tag">TagFilter</a>]   
+			+ 2，开启Client灰度流量，并将灰度请求标记为Tag=gray。@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E8%B7%AF%E7%94%B1%E7%AD%96%E7%95%A5-Tag">TagFilter</a>]   
 			`此时Host1—>TestApp3将有部分灰度请求进入(取决于Client的灰度力度)`
 			+ 3，观察Client灰度流量    
 			+ 4，灰度Host2->TestApp3和Host3->TestApp3，重复步骤(2，3)  
