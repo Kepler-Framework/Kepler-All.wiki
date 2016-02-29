@@ -1,6 +1,6 @@
 + 关于作用        
-变更`一请求一路由`策略为`一请求全路由`策略。客户端生成请求将会转发至所有服务。     
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/broadcast.png" width="100%"/>   
+变更`一请求一路由`策略为`一请求多路由`策略。客户端生成请求将会转发至所有服务并等待最快返回的响应作为结果(无论是否失败)。     
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/compete.png" width="100%"/>   
 <br></br>
 + 如何使用  
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/broadcast">示例下载</a>], 可用于对照以下流程   
