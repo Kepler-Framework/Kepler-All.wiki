@@ -6,7 +6,7 @@
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/filter-host">示例下载</a>], 可用于对照以下流程  
 	+ 实现@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/filter-host/modules/client/src/main/java/com/kepler/PortHostFilter.java">HostFilter</a>]向@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/filter-host/modules/client/src/test/resources/kepler-runtime.xml">容器</a>]注册即可加载   
 <br></br>
-+ 通过以下参数配置开启定向发送请求过滤器：@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/router/filter/impl/AssumedFilter.java">AssumedFilter</a>]   
++ 通过以下参数配置开启定向发送过滤器，将请求发送至指定服务：@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/router/filter/impl/AssumedFilter.java">AssumedFilter</a>]   
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/assume">示例下载</a>], 可用于对照以下流程  
 	```
 		com.kepler.router.filter.impl.AssumedFilter.enabled=true
