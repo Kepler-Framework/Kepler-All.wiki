@@ -30,6 +30,8 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/interface">interface</a>]：`服务接口`
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/service">service</a>]：`服务实现`
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/client">client</a>]：`服务客户端，可用于测试`
+<br></br>
+<br></br>
 + 导入项目(Eclipse Import)  
 `点击Eclipse.File -> Import`，选择`Maven -> Existing Maven Projects`    
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_modules.png" width="100%"/>  
