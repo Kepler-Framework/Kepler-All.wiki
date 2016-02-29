@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/broadcast.png" width="100%"/>   
 + 如何使用  
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/broadcast">示例下载</a>], 可用于对照以下流程   
-	+ 声明接口为@Broadcast以开启广播模式：
+	+ 声明接口为@Broadcast
 	```   
 	@Service(version = "0.0.1-broadcast")
 	public interface TestApp {
@@ -11,7 +11,7 @@
 		public void test(String kepler) throws Exception;
 	}
 	```
-	+ 配置客户端参数，激活Broadcast组件：
+	+ 参数配置，激活Broadcast组件：
 	```
 	com.kepler.invoker.impl.BroadcastInvoker.actived=true
 	```
