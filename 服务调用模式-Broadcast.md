@@ -1,4 +1,4 @@
-+ 关于作用        
++ 作用        
 变更`一请求一路由`策略为`一请求全路由`策略。客户端生成请求将会转发至所有服务。     
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/broadcast.png" width="100%"/>   
 <br></br>
