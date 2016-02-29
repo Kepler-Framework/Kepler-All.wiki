@@ -16,7 +16,6 @@
 	```
 	com.kepler.invoker.impl.BroadcastInvoker.actived=true
 	```
-<br></br>
 + 使用限制
 	+ 仅作用于无需返回结果的服务(如public void ...)   
 	+ 如需要返回结果，请参考@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E6%9C%8D%E5%8A%A1%E8%B0%83%E7%94%A8%E6%A8%A1%E5%BC%8F-ForkJoin">ForkJoin</a>]
