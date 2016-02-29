@@ -22,11 +22,11 @@
 		+ 2，`后续其他资源释放失败(比如资源泄漏)`   
 		+ 3，`由于步骤2导致安全关闭无法顺利完成`   
 		+ 4，`后续更多请求进入服务但无法读取数据库导致服务异常`      
-	+ 方案:
-		+ `增加/切换Tag，使原本命中至该服务的请求改而请求其他服务`   
-		+ `观察`@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]`直到一定时间内没有任何请求进入该服务`
-		+ `Kill -9`
-		<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_shutdown.png" width="100%"/> 
+		+ 方案:
+			+ `增加/切换Tag，使原本命中至该服务的请求改而请求其他服务`   
+			+ `观察`@See[<a href="https://github.com/Kepler-Framework/Kepler-Admin">Kepler Admin</a>]`直到一定时间内没有任何请求进入该服务`
+			+ `Kill -9`
+			<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_shutdown.png" width="100%"/> 
 	+ 灰度发布  
 		+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray">示例下载</a>, 可用于对照以下流程。@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-gray/README.md">测试步骤</a>]  
 	`考虑以下场景`  
