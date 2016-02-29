@@ -7,6 +7,7 @@
 	`mvn clean install`
 	+ (可选)安装至Maven内网私服  
 	`mvn clean deploy`
+<br></br>
 + 构建项目  
 mvn archetype:generate -DarchetypeGroupId=com.kepler \  
 -DarchetypeArtifactId=kepler-maven \  
@@ -15,6 +16,7 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 	`Kepler_Maven坐标`
 	+ -DarchetypeVersion=`0.0.6-SNAPSHOT`  
 	`实际Kepler_Maven版本将所有不同，请注意替换` 
+<br></br>
 + 构建参数  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_create.png" width="100%"/>
 + 目录结构  
@@ -32,6 +34,7 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 + 导入项目(Eclipse Import)  
 `点击Eclipse.File -> Import`，选择`Maven -> Existing Maven Projects`    
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_modules.png" width="100%"/>  
+<br></br>
 + 初始项目  
 `由于构建时已划分模块，需将各模块安装至Maven仓库以供后续开发中能互相引用`  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_install.png" width="100%"/>   
