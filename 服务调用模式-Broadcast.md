@@ -12,7 +12,7 @@
 		public void test(String kepler) throws Exception;
 	}
 	```
-	+ 客户端配置参数，激活Broadcast组件：
+	+ `客户端`配置参数，激活Broadcast组件：
 	```
 	com.kepler.invoker.impl.BroadcastInvoker.actived=true
 	```
