@@ -1,6 +1,6 @@
 + 作用    	
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E8%B7%AF%E7%94%B1%E7%AD%96%E7%95%A5">路由策略</a>]，如果服务路由失败默认将抛出异常   
-	+ 开启@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/mock/Mocker.java">Mocker</a>]允许远程服务不可用时进行本地调用以避免服务不可用  
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/c149b0a671bcaf6116dab81727380ebc559987de/src/main/java/com/kepler/mock/Mocker.java">Mocker</a>]允许远程服务不可用时进行本地调用以避免服务不可用  
 <br></br> 
 + 如何开启
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/mock">示例下载</a>], 可用于对照以下流程  
