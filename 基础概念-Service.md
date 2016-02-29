@@ -11,7 +11,7 @@
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/distribution.png" width="90%"/>   
 	+ `服务调用者如何与服务建立联系？`
 	+ `服务调用者该使用服务什么版本？`
-	+ `如果是`@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%8F%91%E5%B8%83%E4%B8%8E%E8%AE%A2%E9%98%85-%E6%9C%8D%E5%8A%A1%E7%9B%AE%E5%BD%95(Catalog)">极为抽象的接口</a>]`(如Filter)，服务调用者如何按需索取？`
+	+ `如果是`@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%8F%91%E5%B8%83%E4%B8%8E%E8%AE%A2%E9%98%85-%E6%9C%8D%E5%8A%A1%E7%9B%AE%E5%BD%95(Catalog)">极为抽象的接口</a>]`(如Filter)，服务调用者如何按需依赖？`
 <br></br>
 <br></br>
 + Kepler Service是什么   
