@@ -29,9 +29,9 @@
 			<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_shutdown.png" width="100%"/> 
 	+ 灰度发布  
 		+ `考虑以下场景`  
-			+ 1，Client调用@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server1">TestApp1</a>]接口
-			+ 2，TestApp1接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server2">TestApp2</a>]接口
-			+ 3，TestApp2接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server3">TestApp3</a>]接口    
+			+ 1，Client调用@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-gray/server1/modules/interface/src/main/java/com/kepler/TestApp1.java">TestApp1</a>]接口
+			+ 2，TestApp1接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-gray/server2/modules/interface/src/main/java/com/kepler/TestApp2.java">TestApp2</a>]接口
+			+ 3，TestApp2接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-gray/server3/modules/interface/src/main/java/com/kepler/TestApp3.java">TestApp3</a>]接口    
 			`假设TestApp3部署3台服务，如何进行灰度升级？`
 			<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_gray.png" width="100%"/> 
 		+ 方案:  
