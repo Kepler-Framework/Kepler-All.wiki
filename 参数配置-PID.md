@@ -6,7 +6,7 @@
 		com.kepler.main.impl.StartPID.file=pid
 	```
 + 如果使用@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%9E%84%E5%BB%BA-%E6%89%93%E5%8C%85%E4%B8%8E%E9%83%A8%E7%BD%B2">部署脚本</a>]则@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-ServerID(SID)">SID</a>]生成策略将与路径相关  
-	+ 通过以下参数配置禁止相同目录重复发布，默认为False(允许相同路径多次发布服务)：
+	+ 通过以下参数配置禁止相同目录重复发布服务，以免SID混淆，默认为False：
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/pid-conflict">示例下载</a>], 可用于对照以下流程  
 	```
 		com.kepler.main.impl.StartPID.conflict=true
