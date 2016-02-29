@@ -28,14 +28,14 @@
 			+ `Kill -9`
 			<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_shutdown.png" width="100%"/> 
 	+ 灰度发布  
-		+ <a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray">示例下载</a>, 可用于对照以下流程。@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-gray/README.md">测试步骤</a>]  
-	`考虑以下场景`  
-		+ 1，Client调用@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server1">TestApp1</a>]接口
-		+ 2，TestApp1接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server2">TestApp2</a>]接口
-		+ 3，TestApp2接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server3">TestApp3</a>]接口   
-	`假设TestApp3部署3台服务，如何进行灰度升级？`
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_gray.png" width="100%"/> 
+		+ `考虑以下场景`  
+			+ 1，Client调用@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server1">TestApp1</a>]接口
+			+ 2，TestApp1接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server2">TestApp2</a>]接口
+			+ 3，TestApp2接口的实现依赖于@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray/server3">TestApp3</a>]接口    
+			`假设TestApp3部署3台服务，如何进行灰度升级？`
+			<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_gray.png" width="100%"/> 
 		+ 方案:  
+			+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-gray">示例下载</a>], 可用于对照以下流程。@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-gray/README.md">测试步骤</a>] 
 			+ 1，更新Host1中TestApp3服务，并标记为Tag=gray    
 			`此时Host1->TestApp3将不会有请求进入` 
 			+ 2，开启Client灰度流量，并将灰度请求标记为Tag=gray。@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Tag">TagFilter</a>]   
