@@ -24,5 +24,5 @@
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-filter">示例下载</a>], 可用于对照以下流程   
 	+ 开启TagFilter后通过     
 	`curl http://127.0.0.1:6789/?_kepler.tag=kepler&access=HELLO`，调整Tag为kepler   
-	+ 通过参数配置可以调Request中指定参数    
+	+ 通过参数配置可以调整Request中指定参数    
 	`com.kepler.connection.http.TagFilter.key=_kepler.tag`   
