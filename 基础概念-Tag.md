@@ -11,7 +11,11 @@
 <br></br>
 + 传递性    
 `当调用链路某一步被标记Tag后，余下调用链路均会被标记该Tag` 
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_extends.png" width=85%"/>  
+	+ 考虑如下场景Client -> ServiceA -> ServiceB  -> ServiceC -> ServiceD的嵌套调用     
+	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tag_extends.png" width=85%"/>  
+	+ 图1，当所有服务均不标记Tag时，服务与服务呈网状调用   	
+	+ 图2，为ServiceB，ServiceD部分服务标记Tag
+	+ 图3，当请求标记Tag时，服务的路由被限制在绿色部分     
 <br></br>  
 + 场景举例
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E5%AE%89%E5%85%A8%E5%85%B3%E9%97%AD">安全关闭</a>]  
