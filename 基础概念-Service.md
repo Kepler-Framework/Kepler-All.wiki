@@ -7,9 +7,8 @@
 `从以上案例可以看出，接口可能存在多种实现。而使用者也会选择接口的特定实现进行调用。`
 <br></br>
 <br></br>
-+ 传统的接口模式在分布式环境下的困扰   
-`原本良好的设计在分布式环境中可能完全失效了。`
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/distribution.png" width="100%"/>   
++ 传统接口模型在分布式环境下的困扰   
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/distribution.png" width="90%"/>   
 	+ 服务调用者如何与服务建立联系？
 	+ 服务调用者该使用服务什么版本？
 	+ 如果是@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Catalog">更高级别的抽象接口</a>](如Filter)，服务调用者如何按需索取？
