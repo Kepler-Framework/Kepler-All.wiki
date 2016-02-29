@@ -25,8 +25,7 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 <br></br>
 + 目录结构  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_project.png" width="85%"/>
-	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules">modules</a>]  
-	`Maven聚合构建`
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules">modules</a>]：`Maven聚合构建`
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/parent">parent</a>]：`项目共同配置，如需要引入的依赖包`
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/interface">interface</a>]：`服务接口`
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules/service">service</a>]：`服务实现`
