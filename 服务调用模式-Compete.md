@@ -13,14 +13,14 @@
 		public String test(String kepler) throws Exception;
 	}
 	```
-	+ `客户端`配置参数，激活Broadcast组件：
+	+ `客户端`配置参数，激活Compete组件：
 	```
 	com.kepler.invoker.impl.CompeteInvoker.actived=true
 	```
 + 使用限制
 	+ Span越大，参与竞争的服务数量越多，线程消耗越大
 <br></br>
-+ 使用场景     
++ 场景举例     
 	+ 对耗时相对敏感的服务   
 <br></br>
 	
