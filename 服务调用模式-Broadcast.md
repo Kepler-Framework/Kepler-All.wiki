@@ -17,6 +17,7 @@
 	```
 + 使用限制
 	+ 仅作用于无需返回结果的服务(如public void ...)   
+	+ 如需要返回结果，请参考@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E6%9C%8D%E5%8A%A1%E8%B0%83%E7%94%A8%E6%A8%A1%E5%BC%8F-ForkJoin">ForkJoin</a>]
 + 异常处理  
 	+ 仅所有服务均正常返回才表示成功，任一服务出现异常则表示调动失败(被调用服务需考虑幂等实现)   
 + 场景举例
