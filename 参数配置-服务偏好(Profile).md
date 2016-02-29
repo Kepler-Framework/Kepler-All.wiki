@@ -1,5 +1,4 @@
-+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE">参数配置</a>]
-+ Profile的作用       
++ 服务偏好(Profile)的作用       
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/profile">示例下载</a>], 可用于对照以下流程  
 	+ 偏好配置作用于`接口`，覆盖全局配置。
 		+ 比如全局配置：  
