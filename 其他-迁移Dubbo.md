@@ -1,4 +1,4 @@
-###@See[<a href="http://dubbo.io/User+Guide-zh.htm#UserGuide-zh-%E5%BF%AB%E9%80%9F%E5%90%AF%E5%8A%A8">`关于Dubbo`</a>
+###@See[<a href="http://dubbo.io/User+Guide-zh.htm#UserGuide-zh-%E5%BF%AB%E9%80%9F%E5%90%AF%E5%8A%A8">`关于Dubbo`</a>]
 + @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/migrate">示例下载</a>], 可用于对照以下流程  
 + 目录结构:   
 	+ src/main/java
