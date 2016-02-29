@@ -4,18 +4,18 @@
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/compete.png" width="100%"/>   
 <br></br>
 + 如何使用  
-	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/broadcast">示例下载</a>], 可用于对照以下流程   
-	+ 声明接口为@Broadcast
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/compete">示例下载</a>], 可用于对照以下流程   
+	+ 声明接口为@Compete，Span属性表示需要分发的请求数量  
 	```   
-	@Service(version = "0.0.1-broadcast")
+	@Service(version = "0.0.1-compete")
 	public interface TestApp {
-		@Broadcast
-		public void test(String kepler) throws Exception;
+		@Compete(span = 2)
+		public String test(String kepler) throws Exception;
 	}
 	```
 	+ `客户端`配置参数，激活Broadcast组件：
 	```
-	com.kepler.invoker.impl.BroadcastInvoker.actived=true
+	com.kepler.invoker.impl.CompeteInvoker.actived=true
 	```
 + 使用限制
 	+ 仅作用于无需返回结果的服务(如public void ...)   
