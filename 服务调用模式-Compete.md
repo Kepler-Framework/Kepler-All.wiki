@@ -5,7 +5,7 @@
 <br></br>
 + 如何使用  
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/compete">示例下载</a>], 可用于对照以下流程   
-	+ 声明接口为@Compete，Span属性表示需要分发的请求数量  
+	+ 声明接口为@Compete，Span表示需要分发的请求数量  
 	```   
 	@Service(version = "0.0.1-compete")
 	public interface TestApp {
