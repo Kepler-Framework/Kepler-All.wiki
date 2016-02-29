@@ -1,0 +1,16 @@
++ 广播(Broadcast)    
+`变更一请求一路由的处理策略为一请求全路由的处理策略。客户端生成的请求将会转发至所有符合条件的服务`   
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/broadcast">示例下载</a>], 可用于对照以下流程   
+	+ 声明接口为@Broadcast以开启广播模式：
+	```   
+	@Service(version = "0.0.1-broadcast")
+	public interface TestApp {
+		@Broadcast
+		public void test(String kepler) throws Exception;
+	}
+	```
+	+ 配置客户端参数，激活Broadcast组件：
+	```
+	com.kepler.invoker.impl.BroadcastInvoker.actived=true
+	```
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/broadcast.png" width="80%"/>   
