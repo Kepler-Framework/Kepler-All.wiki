@@ -12,7 +12,7 @@
 		com.kepler.main.impl.StartPID.conflict=true
 	```
 + 如果当前进程不发布任何服务(不启动Server)，则不会创建PID文件(比如纯粹的客户端)        
-	+ 通过以下参数配置强制产生PID文件：
+	+ 通过以下参数配置强制创建PID文件：
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/pid-client">示例下载</a>], 可用于对照以下流程  
 	```
 		com.kepler.main.impl.StartPID.force=true
