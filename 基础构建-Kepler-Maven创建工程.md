@@ -21,6 +21,8 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 <br></br>
 + 构建参数  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_create.png" width="100%"/>
+<br></br>
+<br></br>
 + 目录结构  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_project.png" width="100%"/>
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/maven/modules">modules</a>]  
