@@ -1,5 +1,5 @@
 + 传统接口模型
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tradition.png" width="90%"/>
+<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/tradition.png" width="90%"/>    
 `以上是一个良好的，基于接口依赖的设计。`
 	+ Service Interface：`定义了接口契约`
 	+ Service Impl：`实现了接口`
