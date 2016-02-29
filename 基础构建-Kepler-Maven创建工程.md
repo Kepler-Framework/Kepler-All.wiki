@@ -36,7 +36,6 @@ mvn archetype:generate -DarchetypeGroupId=com.kepler \
 `点击Eclipse.File -> Import`，选择`Maven -> Existing Maven Projects`    
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_modules.png" width="100%"/>  
 <br></br>
-<br></br>
 + 初始项目  
 `由于构建时已划分模块，需将各模块安装至Maven仓库以供后续开发中能互相引用`  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/maven_install.png" width="100%"/>   
