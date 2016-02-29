@@ -9,7 +9,6 @@
 			+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-static">示例下载</a>], 可用于对照以下流程
 			+ 通过指定配置@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-static/modules/client/src/test/resources/kepler.conf">com.kepler.host.host.tag=kepler</a>]指定Host Tag为kepler  
 		+ 指定Profile Tag
-			+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E7%89%B9%E6%80%A7-Profile">Profile</a>]
 			+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/tag-static-profile">示例下载</a>], 可用于对照以下流程		
 			+ 通过指定Profile可以为相同@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Service-Instance-&-Host">Host</a>]内的不同服务指定不同Tag
 			@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/tag-static-profile/modules/service/src/main/resources/kepler.conf">com.kepler.Testapp2.com.kepler.host.host.tag=kepler</a>]  
