@@ -34,7 +34,6 @@
 	* 新节点加入后，将实例信息其放入容器内，并与其建立连接
 * 节点变更
 	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/dev_guide/serv_disc_mod.png" width="100%"/>
-	上面图不对
 	* 节点变更后（通常是节点的Tag、优先级等信息的变更），将原来的实例信息取出，并将更新后的实例信息放入容器内。
 	
 * 节点退出
