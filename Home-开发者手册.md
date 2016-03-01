@@ -11,12 +11,15 @@
 	
 ## 基础概念
 ### [Header](id:Header)
-* 考虑一个调用过程：A->B、B->C、C->D。我们需要将一些信息沿着调用线路传下去，比如标签、调用者（RequestId）等信息。我们把这些信息叫做头信息。
+* 为了一些Feature，需要将一些与接口定义无关的参数沿着调用线路传下去，我们把这些统一叫做Header。Header里面有安全令牌（token）、标签([@See 基础概念Tag](https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Tag))、Trace等信息。下面举安全令牌和Trace的例子。
+	* 安全令牌[[@See 参数配置-安全令牌](https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE-%E5%AE%89%E5%85%A8%E4%BB%A4%E7%89%8C)]
+	
+		安全令牌可以阻止(不通过注册中心的)非法连接向服务发送请求。需要将Token透明传入Header中。
 
-* Kepler中，用HeadersContext来负责每个请求的Header的传播。当A执行B的RPC调用时会把Header信息序列化到请求中，这样B在接受到用户的请求后就可以将A的Header信息反序列化出来，并在调用C时候继续把它传递下去。
+	* Trace跟踪[[@See Tracer](https://github.com/Kepler-Framework/Kepler-Trace/wiki/Usage)]
 
-	<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/dev_guide/header_transition.png" width="100%"/>
-讲header的作用，比如传递请求附加信息已实现增强功能 举例安全令牌 讲调用链传播机制 举例trace 不要写实现 headercontext和threadlocal这种不要谈 角度要更高  
+		一次RPC调用的请求链路会通过Trace id将请求上下游串联起来。Trace ID需要透明传递。
+
 
 ## 框架设计
 ### [服务发现](id:服务发现)
