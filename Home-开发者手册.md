@@ -11,16 +11,13 @@
 	
 ## 基础概念
 ### [Header](id:Header)
-* 为了一些Feature，需要将一些与接口定义无关的参数沿着调用线路传下去，我们把这些统一叫做Header。Header里面有安全令牌（token）、标签([@See 基础概念Tag](https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Tag))、Trace等信息。下面举安全令牌和Trace的例子。
-	* 安全令牌[[@See 参数配置-安全令牌](https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE-%E5%AE%89%E5%85%A8%E4%BB%A4%E7%89%8C)]
-	
-		安全令牌可以阻止(不通过注册中心的)非法连接向服务发送请求。需要将Token透明传入Header中。
-
+* 为了某些Feature，需要将仅与RPC请求相关的参数沿调用线路传递，我们把这些参数成为Header。
+`内置Header包括`
+	* 安全令牌[@See 参数配置-安全令牌](https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE-%E5%AE%89%E5%85%A8%E4%BB%A4%E7%89%8C)]
+	`安全令牌可以阻止(不通过注册中心的)非法连接向服务发送请求`
+	* 标签([@See 基础概念Tag](https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Tag))
 	* Trace跟踪[[@See Tracer](https://github.com/Kepler-Framework/Kepler-Trace/wiki/Usage)]
-
-		一次RPC调用的请求链路会通过Trace id将请求上下游串联起来。Trace ID需要透明传递。
-
-
+	`RPC请求通过Trace ID串联，形成完整调用链路`
 ## 框架设计
 ### [服务发现](id:服务发现)
 	
