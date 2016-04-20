@@ -8,7 +8,7 @@
 		...
 		}
 	```
-	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/version-client/modules/service/src/main/java/com/kepler/impl/TestApp2Impl.java>服务</a>]版本为`0.0.2-version`	
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/version-client/modules/service/src/main/java/com/kepler/impl/TestApp2Impl.java">服务</a>]版本为`0.0.2-version`	
 	```
 		@Autowired(version = { "0.0.2-version" })
 		public class TestApp2Impl implements TestApp {
