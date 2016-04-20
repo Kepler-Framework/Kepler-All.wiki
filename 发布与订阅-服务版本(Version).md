@@ -1,8 +1,6 @@
 + 作用    
-`如果服务被下游系统严重依赖，不能因为某项更新而造成下游系统的强制更新`    
-<img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/multi-version.png" width="85%"/>    
-+ 兼容发布    
-	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/version">示例下载</a>], 可用于对照以下流程  
+`允许客户端订阅接口签名与本地存根(Interface JAR)一致, 但版本号(Version)不同的服务`      
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/version-client">示例下载</a>], 可用于对照以下流程  
 	```
 		@Autowired(version = { "0.0.1-version", "0.0.2-version" })
 		public class TestAppImpl implements TestApp 
