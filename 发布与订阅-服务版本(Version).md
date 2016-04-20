@@ -1,7 +1,7 @@
 + 作用    
 `允许客户端订阅接口签名与本地存根(Interface)一致, 但版本号(Version)不同的服务`      
 	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/tree/master/version-client">示例下载</a>], 可用于对照以下流程  
-	+ 本地存根(@See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/version-client/modules/interface/src/main/java/com/kepler/TestApp.java">Interface</a>])为`0.0.1-version`
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-Example/blob/master/version-client/modules/interface/src/main/java/com/kepler/TestApp.java">本地存根</a>](Interface)为`0.0.1-version`
 	```
 		@Service(version = "0.0.1-version")
 		public interface TestApp {
