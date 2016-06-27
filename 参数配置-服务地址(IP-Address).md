@@ -4,7 +4,8 @@
 	```
 		com.kepler.host.impl.ServerHost.pattern=正则表达式
 	```
-	+ 通过修改参数配置指定是否检查!isSiteLocalAddress&&!isLoopbackAddress(用于虚拟网卡)：
+	+ 通过修改参数配置指定是否检查!isSiteLocalAddress&&!isLoopbackAddress：
 	```
 		com.kepler.host.impl.ServerHost.check=false
-	```		
+	```	
+	`用于虚拟网卡`	
