@@ -20,5 +20,5 @@
 <br></br> 
 + Header与多线程请求  
 `由于Header通过ThreadLocal进行传递,如果使用多线程调用将会造成调用链中的Header丢失`
-	+ 使用@See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/bff4783f69001b9647341873b5bc9082c92771c7/src/main/java/com/kepler/thread/ThreadFactoryDelegate.java">ThreadFactoryDelegate(ExecutorService)</a>]提交多线程任务用以保证Header的传递
+	+ @See[<a href="https://github.com/Kepler-Framework/Kepler-All/blob/bff4783f69001b9647341873b5bc9082c92771c7/src/main/java/com/kepler/thread/ThreadFactoryDelegate.java">ThreadFactoryDelegate(ExecutorService)</a>]提交多线程任务以保证Header传递
   
