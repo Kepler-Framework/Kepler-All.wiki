@@ -26,4 +26,5 @@
 	`curl http://127.0.0.1:6789/?_kepler.tag=kepler&access=HELLO`，调整Tag为kepler   
 	+ 通过参数配置可以调整Request中指定参数    
 	`com.kepler.connection.http.TagFilter.key=_kepler.tag`  
+<br></br>
 + @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5-Header">多线程传递</a>]
