@@ -3,3 +3,6 @@
 + Header有效期  
 `调用链中的所有节点(Serice/Client)均会保留链路之前的Header,并可以添加(覆盖)额外Header传递下去`  
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/header.png" width="90%"/>
++ 已使用场景  
+	+ Tag
+ 	+ Trace
