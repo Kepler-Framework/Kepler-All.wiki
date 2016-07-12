@@ -1,3 +1,3 @@
 + Header是什么    
-`当接口实现通过Service将自身发布为服务，称其为一个服务实例或者Service Instance`
+`包裹在请求中,用以描述某些附加信息的元数据`
 <img src="https://raw.githubusercontent.com/Kepler-Framework/Kepler-Images/master/header.png" width="120%"/>
