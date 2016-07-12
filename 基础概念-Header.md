@@ -19,4 +19,5 @@
 `获取上下文相关Header.` @See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E8%B7%AF%E7%94%B1%E7%AD%96%E7%95%A5-HostFilter">HostFilter</a>]   
 <br></br> 
 + Header与多线程请求  
+`由于Header通过ThreadLocal进行传递,如果使用多线程调用将会造成调用链中的Header丢失`
   
