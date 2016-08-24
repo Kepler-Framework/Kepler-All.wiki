@@ -8,7 +8,7 @@
 	```
 		com.kepler.mock.impl.DefaultMockerContext.mock=true
 	```   
-	+ 或开启Profile，支持动态参数。@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E8%B7%AF%E7%94%B1%E7%AD%96%E7%95%A5">动态参数</a>]    
+	+ 或开启Profile，支持动态参数。@See[<a href="https://github.com/Kepler-Framework/Kepler-All/wiki/%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE-%E5%8A%A8%E6%80%81%E5%8F%82%E6%95%B0">动态参数</a>]    
 	```
 		com.kepler.config.Profile.enabled=true   
 		com.kepler.TestApp2.com.kepler.mock.impl.DefaultMockerContext.mock=true   
